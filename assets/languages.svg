@@ -3,15 +3,15 @@
 text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;fill:#e6edf3}
 .sans{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif}
 .muted{fill:#7d8590} .accent{fill:#a371f7}
-.pop,.fadeup,.drop,.flip,.ns,.sq{animation-duration:13s;animation-timing-function:ease-in-out;animation-iteration-count:infinite;animation-fill-mode:backwards;transform-box:fill-box;transform-origin:center}
+.pop,.fadeup,.drop,.flip,.ns,.sq{animation-duration:13s;animation-timing-function:ease-in-out;animation-iteration-count:1;animation-fill-mode:both;transform-box:fill-box;transform-origin:center}
 .pop{animation-name:pop} .fadeup{animation-name:fadeup}
 .drop{animation-name:drop} .flip{animation-name:flip}
 .ns{animation-name:lightup} .sq{animation-name:pop}
-@keyframes pop{0%{opacity:0;transform:scale(.15)}6%{opacity:1;transform:scale(1.18)}9%{opacity:1;transform:scale(1)}88%{opacity:1;transform:scale(1)}96%,100%{opacity:0;transform:scale(.15)}}
-@keyframes fadeup{0%{opacity:0;transform:translateY(12px)}7%{opacity:1;transform:translateY(0)}88%{opacity:1;transform:translateY(0)}96%,100%{opacity:0;transform:translateY(12px)}}
-@keyframes drop{0%{opacity:0;transform:translateY(-52px)}7%{opacity:1;transform:translateY(0)}88%{opacity:1;transform:translateY(0)}96%,100%{opacity:0;transform:translateY(-52px)}}
-@keyframes flip{0%{opacity:0;transform:scaleY(.08)}7%{opacity:1;transform:scaleY(1)}88%{opacity:1;transform:scaleY(1)}96%,100%{opacity:0;transform:scaleY(.08)}}
-@keyframes lightup{0%{fill:#161b22;opacity:.4}8%{fill:var(--c);opacity:1}88%{fill:var(--c);opacity:1}96%,100%{fill:#161b22;opacity:.4}}
+@keyframes pop{0%{opacity:0;transform:scale(.15)}6%{opacity:1;transform:scale(1.18)}9%{opacity:1;transform:scale(1)}100%{opacity:1;transform:scale(1)}}
+@keyframes fadeup{0%{opacity:0;transform:translateY(12px)}7%{opacity:1;transform:translateY(0)}100%{opacity:1;transform:translateY(0)}}
+@keyframes drop{0%{opacity:0;transform:translateY(-52px)}7%{opacity:1;transform:translateY(0)}100%{opacity:1;transform:translateY(0)}}
+@keyframes flip{0%{opacity:0;transform:scaleY(.08)}7%{opacity:1;transform:scaleY(1)}100%{opacity:1;transform:scaleY(1)}}
+@keyframes lightup{0%{fill:#161b22;opacity:.4}8%{fill:var(--c);opacity:1}100%{fill:var(--c);opacity:1}}
 
 </style>
 <rect x="1" y="1" width="898" height="328" rx="16" fill="#0d1117" stroke="#30363d"/>
