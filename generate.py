@@ -85,15 +85,15 @@ def css(theme, duration, extra=""):
 text{{font-family:{MONO};fill:{t['text']}}}
 .sans{{font-family:{SANS}}}
 .muted{{fill:{t['muted']}}} .accent{{fill:{t['accent']}}}
-.pop,.fadeup,.drop,.flip,.ns,.sq{{animation-duration:{duration}s;animation-timing-function:ease-in-out;animation-iteration-count:infinite;animation-fill-mode:backwards;transform-box:fill-box;transform-origin:center}}
+.pop,.fadeup,.drop,.flip,.ns,.sq{{animation-duration:{duration}s;animation-timing-function:ease-in-out;animation-iteration-count:1;animation-fill-mode:both;transform-box:fill-box;transform-origin:center}}
 .pop{{animation-name:pop}} .fadeup{{animation-name:fadeup}}
 .drop{{animation-name:drop}} .flip{{animation-name:flip}}
 .ns{{animation-name:lightup}} .sq{{animation-name:pop}}
-@keyframes pop{{0%{{opacity:0;transform:scale(.15)}}6%{{opacity:1;transform:scale(1.18)}}9%{{opacity:1;transform:scale(1)}}88%{{opacity:1;transform:scale(1)}}96%,100%{{opacity:0;transform:scale(.15)}}}}
-@keyframes fadeup{{0%{{opacity:0;transform:translateY(12px)}}7%{{opacity:1;transform:translateY(0)}}88%{{opacity:1;transform:translateY(0)}}96%,100%{{opacity:0;transform:translateY(12px)}}}}
-@keyframes drop{{0%{{opacity:0;transform:translateY(-52px)}}7%{{opacity:1;transform:translateY(0)}}88%{{opacity:1;transform:translateY(0)}}96%,100%{{opacity:0;transform:translateY(-52px)}}}}
-@keyframes flip{{0%{{opacity:0;transform:scaleY(.08)}}7%{{opacity:1;transform:scaleY(1)}}88%{{opacity:1;transform:scaleY(1)}}96%,100%{{opacity:0;transform:scaleY(.08)}}}}
-@keyframes lightup{{0%{{fill:{t['greens'][0]};opacity:.4}}8%{{fill:var(--c);opacity:1}}88%{{fill:var(--c);opacity:1}}96%,100%{{fill:{t['greens'][0]};opacity:.4}}}}
+@keyframes pop{{0%{{opacity:0;transform:scale(.15)}}6%{{opacity:1;transform:scale(1.18)}}9%{{opacity:1;transform:scale(1)}}100%{{opacity:1;transform:scale(1)}}}}
+@keyframes fadeup{{0%{{opacity:0;transform:translateY(12px)}}7%{{opacity:1;transform:translateY(0)}}100%{{opacity:1;transform:translateY(0)}}}}
+@keyframes drop{{0%{{opacity:0;transform:translateY(-52px)}}7%{{opacity:1;transform:translateY(0)}}100%{{opacity:1;transform:translateY(0)}}}}
+@keyframes flip{{0%{{opacity:0;transform:scaleY(.08)}}7%{{opacity:1;transform:scaleY(1)}}100%{{opacity:1;transform:scaleY(1)}}}}
+@keyframes lightup{{0%{{fill:{t['greens'][0]};opacity:.4}}8%{{fill:var(--c);opacity:1}}100%{{fill:var(--c);opacity:1}}}}
 {extra}
 </style>"""
 
@@ -212,9 +212,8 @@ def about(theme, s):
             f'<text class="fadeup" x="92" y="{y}" font-size="16" '
             f'style="animation-delay:{d+0.1:.2f}s">'
             f'<tspan class="accent">{hsh}</tspan>  {escape(msg)}{tag}</text>')
-    extra = (f".branch{{animation:draw 13s ease-in-out infinite;animation-fill-mode:backwards}}"
-             f"@keyframes draw{{0%{{stroke-dashoffset:{length}}}14%{{stroke-dashoffset:0}}"
-             f"88%{{stroke-dashoffset:0}}96%,100%{{stroke-dashoffset:{length}}}}}")
+    extra = (f".branch{{animation:draw 3s ease-in-out 1;animation-fill-mode:both}}"
+             f"@keyframes draw{{0%{{stroke-dashoffset:{length}}}100%{{stroke-dashoffset:0}}}}")
     return svg(theme, y_last + 42, 13, "\n".join(parts), extra)
 
 
