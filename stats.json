@@ -1,0 +1,246 @@
+{
+  "about": [
+    [
+      "f3a9c1e",
+      "Web Developer & Team Lead (E-commerce) @ OnScope Media"
+    ],
+    [
+      "8b2d4a7",
+      "OnScope Media since Feb 2024 — freelancing since ~2021"
+    ],
+    [
+      "c51e902",
+      "50+ websites shipped — WordPress, Shopify, React, Next.js"
+    ],
+    [
+      "27f6b3d",
+      "12th class, Pre-Computer Science — Ali Baba College, Jamshoro"
+    ],
+    [
+      "9a04e18",
+      "Kotri, Sindh, Pakistan — remote worldwide, ~20 hrs/week"
+    ],
+    [
+      "d7c31f5",
+      "abdullahaliu490@gmail.com · WhatsApp +92 325 8914798"
+    ]
+  ],
+  "languages": {
+    "CSS": 8,
+    "HTML": 16,
+    "JavaScript": 20,
+    "PHP": 4,
+    "TypeScript": 52
+  },
+  "links": [
+    [
+      "Portfolio",
+      "abdullah-dev-self.vercel.app",
+      "https://abdullah-dev-self.vercel.app"
+    ],
+    [
+      "LinkedIn",
+      "linkedin.com/in/syedabdullahdeveloper",
+      "https://www.linkedin.com/in/syedabdullahdeveloper"
+    ],
+    [
+      "Email",
+      "abdullahaliu490@gmail.com",
+      "mailto:abdullahaliu490@gmail.com"
+    ],
+    [
+      "GitHub",
+      "github.com/AbdullahWebsiteDev",
+      "https://github.com/AbdullahWebsiteDev"
+    ]
+  ],
+  "name_lines": [
+    "SYED",
+    "ABDULLAH",
+    "SHAH"
+  ],
+  "photo": "photo.jpg",
+  "projects": [
+    [
+      "signalist_stock-tracker",
+      "Real-time stock tracker with live charts, watchlists and price alerts.",
+      "TypeScript"
+    ],
+    [
+      "yoom",
+      "Video conferencing app with meetings, recordings and scheduling.",
+      "TypeScript"
+    ],
+    [
+      "yc_directory",
+      "Startup pitch directory — browse, search and submit startup ideas.",
+      "TypeScript"
+    ],
+    [
+      "abdullah-3d-portfolio",
+      "Interactive 3D portfolio built with React Three Fiber.",
+      "JavaScript"
+    ]
+  ],
+  "public_repos": 13,
+  "repos_total": 25,
+  "stack": [
+    [
+      "WordPress",
+      "CMS",
+      "#21759b"
+    ],
+    [
+      "Elementor",
+      "Page builder",
+      "#92003b"
+    ],
+    [
+      "WooCommerce",
+      "Online stores",
+      "#96588a"
+    ],
+    [
+      "Shopify",
+      "E-commerce",
+      "#95bf47"
+    ],
+    [
+      "Liquid",
+      "Shopify themes",
+      "#95bf47"
+    ],
+    [
+      "React",
+      "Frontend",
+      "#61dafb"
+    ],
+    [
+      "Next.js",
+      "Full-stack",
+      "#e6edf3"
+    ],
+    [
+      "Node.js",
+      "Backend",
+      "#339933"
+    ],
+    [
+      "TypeScript",
+      "Language",
+      "#3178c6"
+    ],
+    [
+      "JavaScript",
+      "Language",
+      "#f7df1e"
+    ],
+    [
+      "HTML5",
+      "Markup",
+      "#e34f26"
+    ],
+    [
+      "CSS3",
+      "Styling",
+      "#1572b6"
+    ],
+    [
+      "Tailwind CSS",
+      "CSS framework",
+      "#38bdf8"
+    ],
+    [
+      "PHP",
+      "Backend",
+      "#777bb4"
+    ],
+    [
+      "Git & GitHub",
+      "Version control",
+      "#f05032"
+    ],
+    [
+      "REST APIs",
+      "Integrations",
+      "#26a641"
+    ]
+  ],
+  "subtitle": "Web Developer & Team Lead",
+  "subtitle2": "WordPress · Shopify · React · SEO",
+  "username": "AbdullahWebsiteDev",
+  "websites_shipped": "50+",
+  "years_building": "4+",
+  "experience": [
+    [
+      "WordPress",
+      "Elementor builds, theme/plugin customization, WooCommerce stores"
+    ],
+    [
+      "Shopify",
+      "Liquid theme customization, store setup and SEO"
+    ],
+    [
+      "Danish clients",
+      "Fiddle's Snacks (fiddles.dk) · KÉVANNI Copenhagen (kevanni.com)"
+    ],
+    [
+      "Technical SEO",
+      "3 years — GSC, GA4, schema, Core Web Vitals, redirects/indexing"
+    ],
+    [
+      "Video editing",
+      "Premiere Pro & CapCut daily; own YouTube channel + TikTok"
+    ],
+    [
+      "Design & ads",
+      "Canva graphic design, social media management, Meta/Google Ads"
+    ],
+    [
+      "Code stack",
+      "React, Next.js, Node.js, TypeScript, JavaScript, HTML/CSS, PHP"
+    ]
+  ],
+  "skills": [
+    [
+      "E-commerce & SEO",
+      "#26a641",
+      [
+        "Technical SEO",
+        "On-Page SEO",
+        "Keyword Research",
+        "Google Search Console",
+        "GA4",
+        "Schema Markup",
+        "Core Web Vitals",
+        "Conversion Optimization"
+      ]
+    ],
+    [
+      "AI & Automation",
+      "#a371f7",
+      [
+        "AI Web Development",
+        "Claude",
+        "ChatGPT",
+        "AI Agents",
+        "Prompt Engineering"
+      ]
+    ],
+    [
+      "Creative & Media",
+      "#f778ba",
+      [
+        "Premiere Pro",
+        "CapCut",
+        "After Effects (basic)",
+        "Canva",
+        "Graphic Design",
+        "Social Media Management",
+        "Meta Ads",
+        "Google Ads"
+      ]
+    ]
+  ],
+  "contributions": null
+}
