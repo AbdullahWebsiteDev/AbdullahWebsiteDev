@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="412" viewBox="0 0 900 412" role="img">
+<style>
+text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;fill:#e6edf3}
+.sans{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif}
+.muted{fill:#7d8590} .accent{fill:#a371f7}
+.pop,.fadeup,.drop,.flip,.ns,.sq{animation-duration:13s;animation-timing-function:ease-in-out;animation-iteration-count:infinite;animation-fill-mode:backwards;transform-box:fill-box;transform-origin:center}
+.pop{animation-name:pop} .fadeup{animation-name:fadeup}
+.drop{animation-name:drop} .flip{animation-name:flip}
+.ns{animation-name:lightup} .sq{animation-name:pop}
+@keyframes pop{0%{opacity:0;transform:scale(.15)}6%{opacity:1;transform:scale(1.18)}9%{opacity:1;transform:scale(1)}88%{opacity:1;transform:scale(1)}96%,100%{opacity:0;transform:scale(.15)}}
+@keyframes fadeup{0%{opacity:0;transform:translateY(12px)}7%{opacity:1;transform:translateY(0)}88%{opacity:1;transform:translateY(0)}96%,100%{opacity:0;transform:translateY(12px)}}
+@keyframes drop{0%{opacity:0;transform:translateY(-52px)}7%{opacity:1;transform:translateY(0)}88%{opacity:1;transform:translateY(0)}96%,100%{opacity:0;transform:translateY(-52px)}}
+@keyframes flip{0%{opacity:0;transform:scaleY(.08)}7%{opacity:1;transform:scaleY(1)}88%{opacity:1;transform:scaleY(1)}96%,100%{opacity:0;transform:scaleY(.08)}}
+@keyframes lightup{0%{fill:#161b22;opacity:.4}8%{fill:var(--c);opacity:1}88%{fill:var(--c);opacity:1}96%,100%{fill:#161b22;opacity:.4}}
+
+</style>
+<rect x="1" y="1" width="898" height="410" rx="16" fill="#0d1117" stroke="#30363d"/>
+<rect class="pop" x="28" y="30" width="13" height="13" rx="3" fill="#006d32" style="animation-delay:0.10s"/><rect class="pop" x="45" y="30" width="13" height="13" rx="3" fill="#26a641" style="animation-delay:0.22s"/><rect class="pop" x="62" y="30" width="13" height="13" rx="3" fill="#39d353" style="animation-delay:0.34s"/><text class="sans fadeup" x="86" y="44" font-size="21" font-weight="700" style="animation-delay:0.10s">Experience</text>
+<rect class="pop" x="28" y="83" width="11" height="11" rx="2.5" fill="#26a641" style="animation-delay:0.30s"/>
+<rect class="pop" x="43" y="83" width="11" height="11" rx="2.5" fill="#39d353" style="animation-delay:0.38s"/>
+<text class="sans fadeup" x="72" y="96" font-size="16" font-weight="700" style="animation-delay:0.30s">WordPress</text>
+<text class="sans fadeup muted" x="256" y="96" font-size="15.5" style="animation-delay:0.42s">Elementor builds, theme/plugin customization, WooCommerce stores</text>
+<line x1="28" y1="112" x2="872" y2="112" stroke="#30363d" opacity="0.55"/>
+<rect class="pop" x="28" y="127" width="11" height="11" rx="2.5" fill="#26a641" style="animation-delay:0.52s"/>
+<rect class="pop" x="43" y="127" width="11" height="11" rx="2.5" fill="#39d353" style="animation-delay:0.60s"/>
+<text class="sans fadeup" x="72" y="140" font-size="16" font-weight="700" style="animation-delay:0.52s">Shopify</text>
+<text class="sans fadeup muted" x="256" y="140" font-size="15.5" style="animation-delay:0.64s">Liquid theme customization, store setup and SEO</text>
+<line x1="28" y1="156" x2="872" y2="156" stroke="#30363d" opacity="0.55"/>
+<rect class="pop" x="28" y="171" width="11" height="11" rx="2.5" fill="#26a641" style="animation-delay:0.74s"/>
+<rect class="pop" x="43" y="171" width="11" height="11" rx="2.5" fill="#39d353" style="animation-delay:0.82s"/>
+<text class="sans fadeup" x="72" y="184" font-size="16" font-weight="700" style="animation-delay:0.74s">Danish clients</text>
+<text class="sans fadeup muted" x="256" y="184" font-size="15.5" style="animation-delay:0.86s">Fiddle's Snacks (fiddles.dk) · KÉVANNI Copenhagen (kevanni.com)</text>
+<line x1="28" y1="200" x2="872" y2="200" stroke="#30363d" opacity="0.55"/>
+<rect class="pop" x="28" y="215" width="11" height="11" rx="2.5" fill="#26a641" style="animation-delay:0.96s"/>
+<rect class="pop" x="43" y="215" width="11" height="11" rx="2.5" fill="#39d353" style="animation-delay:1.04s"/>
+<text class="sans fadeup" x="72" y="228" font-size="16" font-weight="700" style="animation-delay:0.96s">Technical SEO</text>
+<text class="sans fadeup muted" x="256" y="228" font-size="15.5" style="animation-delay:1.08s">3 years — GSC, GA4, schema, Core Web Vitals, redirects/indexing</text>
+<line x1="28" y1="244" x2="872" y2="244" stroke="#30363d" opacity="0.55"/>
+<rect class="pop" x="28" y="259" width="11" height="11" rx="2.5" fill="#26a641" style="animation-delay:1.18s"/>
+<rect class="pop" x="43" y="259" width="11" height="11" rx="2.5" fill="#39d353" style="animation-delay:1.26s"/>
+<text class="sans fadeup" x="72" y="272" font-size="16" font-weight="700" style="animation-delay:1.18s">Video editing</text>
+<text class="sans fadeup muted" x="256" y="272" font-size="15.5" style="animation-delay:1.30s">Premiere Pro &amp; CapCut daily; own YouTube channel + TikTok</text>
+<line x1="28" y1="288" x2="872" y2="288" stroke="#30363d" opacity="0.55"/>
+<rect class="pop" x="28" y="303" width="11" height="11" rx="2.5" fill="#26a641" style="animation-delay:1.40s"/>
+<rect class="pop" x="43" y="303" width="11" height="11" rx="2.5" fill="#39d353" style="animation-delay:1.48s"/>
+<text class="sans fadeup" x="72" y="316" font-size="16" font-weight="700" style="animation-delay:1.40s">Design &amp; ads</text>
+<text class="sans fadeup muted" x="256" y="316" font-size="15.5" style="animation-delay:1.52s">Canva graphic design, social media management, Meta/Google Ads</text>
+<line x1="28" y1="332" x2="872" y2="332" stroke="#30363d" opacity="0.55"/>
+<rect class="pop" x="28" y="347" width="11" height="11" rx="2.5" fill="#26a641" style="animation-delay:1.62s"/>
+<rect class="pop" x="43" y="347" width="11" height="11" rx="2.5" fill="#39d353" style="animation-delay:1.70s"/>
+<text class="sans fadeup" x="72" y="360" font-size="16" font-weight="700" style="animation-delay:1.62s">Code stack</text>
+<text class="sans fadeup muted" x="256" y="360" font-size="15.5" style="animation-delay:1.74s">React, Next.js, Node.js, TypeScript, JavaScript, HTML/CSS, PHP</text>
+</svg>
