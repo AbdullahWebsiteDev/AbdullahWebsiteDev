@@ -236,8 +236,8 @@ def stack(theme, s):
                      f'font-weight="700">{escape(name)}</text>')
         inner.append(f'<text class="sans muted" x="58" y="57" font-size="12.5">'
                      f'{escape(sub)}</text>')
-        parts.append(f'<g class="flip" transform="translate({x:.0f},{y})" '
-                     f'style="animation-delay:{d:.2f}s">' + "".join(inner) + "</g>")
+        parts.append(f'<g transform="translate({x:.0f},{y})"><g class="flip" '
+                     f'style="animation-delay:{d:.2f}s">' + "".join(inner) + "</g></g>")
     return svg(theme, 64 + 4 * ch + 3 * gap + 26, 13, "\n".join(parts))
 
 
@@ -338,8 +338,8 @@ def projects(theme, s):
                      f'{escape(lang)}</text>'
                      f'<text class="muted" x="{cw-18}" y="{ch-11}" font-size="12" '
                      f'text-anchor="end">github.com/{s["username"]}</text>')
-        parts.append(f'<g class="fadeup" transform="translate({x},{y})" '
-                     f'style="animation-delay:{d:.2f}s">' + "".join(inner) + "</g>")
+        parts.append(f'<g transform="translate({x},{y})"><g class="fadeup" '
+                     f'style="animation-delay:{d:.2f}s">' + "".join(inner) + "</g></g>")
     return svg(theme, 64 + 2 * ch + gap + 26, 13, "\n".join(parts))
 
 
@@ -360,9 +360,9 @@ def links(theme, s):
                      f'font-weight="700">{escape(label)}</text>')
         inner.append(f'<text class="muted" x="76" y="50" font-size="13.5">'
                      f'{escape(value)}</text>')
-        parts.append(f'<a href="{escape(url)}"><g class="flip" '
-                     f'transform="translate({x},{y})" style="animation-delay:{d:.2f}s">'
-                     + "".join(inner) + "</g></a>")
+        parts.append(f'<a href="{escape(url)}"><g transform="translate({x},{y})">'
+                     f'<g class="flip" style="animation-delay:{d:.2f}s">'
+                     + "".join(inner) + "</g></g></a>")
     return svg(theme, 64 + 2 * ch + gap + 26, 13, "\n".join(parts))
 
 
@@ -433,8 +433,8 @@ def skills(theme, s):
                              f'rx="2.2" fill="{color}" opacity="{1 - c*0.28:.2f}"/>')
             inner.append(f'<text class="sans" x="14" y="44" font-size="14.5" '
                          f'font-weight="600">{escape(name)}</text>')
-            parts.append(f'<g class="flip" transform="translate({x:.0f},{by})" '
-                         f'style="animation-delay:{d:.2f}s">' + "".join(inner) + "</g>")
+            parts.append(f'<g transform="translate({x:.0f},{by})"><g class="flip" '
+                         f'style="animation-delay:{d:.2f}s">' + "".join(inner) + "</g></g>")
         y += ((len(items) + 3) // 4) * (ch + gap) + 14
     return svg(theme, y + 6, 14, "\n".join(parts))
 
