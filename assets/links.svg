@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="234" viewBox="0 0 900 234" role="img">
+<style>
+text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;fill:#e6edf3}
+.sans{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif}
+.muted{fill:#7d8590} .accent{fill:#a371f7}
+.pop,.fadeup,.drop,.flip,.ns,.sq{animation-duration:13s;animation-timing-function:ease-in-out;animation-iteration-count:infinite;animation-fill-mode:backwards;transform-box:fill-box;transform-origin:center}
+.pop{animation-name:pop} .fadeup{animation-name:fadeup}
+.drop{animation-name:drop} .flip{animation-name:flip}
+.ns{animation-name:lightup} .sq{animation-name:pop}
+@keyframes pop{0%{opacity:0;transform:scale(.15)}6%{opacity:1;transform:scale(1.18)}9%{opacity:1;transform:scale(1)}88%{opacity:1;transform:scale(1)}96%,100%{opacity:0;transform:scale(.15)}}
+@keyframes fadeup{0%{opacity:0;transform:translateY(12px)}7%{opacity:1;transform:translateY(0)}88%{opacity:1;transform:translateY(0)}96%,100%{opacity:0;transform:translateY(12px)}}
+@keyframes drop{0%{opacity:0;transform:translateY(-52px)}7%{opacity:1;transform:translateY(0)}88%{opacity:1;transform:translateY(0)}96%,100%{opacity:0;transform:translateY(-52px)}}
+@keyframes flip{0%{opacity:0;transform:scaleY(.08)}7%{opacity:1;transform:scaleY(1)}88%{opacity:1;transform:scaleY(1)}96%,100%{opacity:0;transform:scaleY(.08)}}
+@keyframes lightup{0%{fill:#161b22;opacity:.4}8%{fill:var(--c);opacity:1}88%{fill:var(--c);opacity:1}96%,100%{fill:#161b22;opacity:.4}}
+
+</style>
+<rect x="1" y="1" width="898" height="232" rx="16" fill="#0d1117" stroke="#30363d"/>
+<rect class="pop" x="28" y="30" width="13" height="13" rx="3" fill="#006d32" style="animation-delay:0.10s"/><rect class="pop" x="45" y="30" width="13" height="13" rx="3" fill="#26a641" style="animation-delay:0.22s"/><rect class="pop" x="62" y="30" width="13" height="13" rx="3" fill="#39d353" style="animation-delay:0.34s"/><text class="sans fadeup" x="86" y="44" font-size="21" font-weight="700" style="animation-delay:0.10s">Find me</text>
+<a href="https://abdullah-dev-self.vercel.app"><g class="flip" transform="translate(28,64)" style="animation-delay:0.30s"><rect width="414" height="64" rx="12" fill="#161b22" stroke="#30363d"/><rect x="18" y="25" width="11" height="11" rx="2.5" fill="#006d32"/><rect x="33" y="25" width="11" height="11" rx="2.5" fill="#26a641"/><rect x="48" y="25" width="11" height="11" rx="2.5" fill="#39d353"/><text class="sans" x="76" y="30" font-size="16.5" font-weight="700">Portfolio</text><text class="muted" x="76" y="50" font-size="13.5">abdullah-dev-self.vercel.app</text></g></a>
+<a href="https://www.linkedin.com/in/syedabdullahdeveloper"><g class="flip" transform="translate(458,64)" style="animation-delay:0.48s"><rect width="414" height="64" rx="12" fill="#161b22" stroke="#30363d"/><rect x="18" y="25" width="11" height="11" rx="2.5" fill="#006d32"/><rect x="33" y="25" width="11" height="11" rx="2.5" fill="#26a641"/><rect x="48" y="25" width="11" height="11" rx="2.5" fill="#39d353"/><text class="sans" x="76" y="30" font-size="16.5" font-weight="700">LinkedIn</text><text class="muted" x="76" y="50" font-size="13.5">linkedin.com/in/syedabdullahdeveloper</text></g></a>
+<a href="mailto:abdullahaliu490@gmail.com"><g class="flip" transform="translate(28,144)" style="animation-delay:0.66s"><rect width="414" height="64" rx="12" fill="#161b22" stroke="#30363d"/><rect x="18" y="25" width="11" height="11" rx="2.5" fill="#006d32"/><rect x="33" y="25" width="11" height="11" rx="2.5" fill="#26a641"/><rect x="48" y="25" width="11" height="11" rx="2.5" fill="#39d353"/><text class="sans" x="76" y="30" font-size="16.5" font-weight="700">Email</text><text class="muted" x="76" y="50" font-size="13.5">abdullahaliu490@gmail.com</text></g></a>
+<a href="https://github.com/AbdullahWebsiteDev"><g class="flip" transform="translate(458,144)" style="animation-delay:0.84s"><rect width="414" height="64" rx="12" fill="#161b22" stroke="#30363d"/><rect x="18" y="25" width="11" height="11" rx="2.5" fill="#006d32"/><rect x="33" y="25" width="11" height="11" rx="2.5" fill="#26a641"/><rect x="48" y="25" width="11" height="11" rx="2.5" fill="#39d353"/><text class="sans" x="76" y="30" font-size="16.5" font-weight="700">GitHub</text><text class="muted" x="76" y="50" font-size="13.5">github.com/AbdullahWebsiteDev</text></g></a>
+</svg>
