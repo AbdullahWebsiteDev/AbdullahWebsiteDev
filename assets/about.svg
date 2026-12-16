@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="355" viewBox="0 0 900 355" role="img">
+<style>
+text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;fill:#e6edf3}
+.sans{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif}
+.muted{fill:#7d8590} .accent{fill:#a371f7}
+.pop,.fadeup,.drop,.flip,.ns,.sq{animation-duration:13s;animation-timing-function:ease-in-out;animation-iteration-count:infinite;animation-fill-mode:backwards;transform-box:fill-box;transform-origin:center}
+.pop{animation-name:pop} .fadeup{animation-name:fadeup}
+.drop{animation-name:drop} .flip{animation-name:flip}
+.ns{animation-name:lightup} .sq{animation-name:pop}
+@keyframes pop{0%{opacity:0;transform:scale(.15)}6%{opacity:1;transform:scale(1.18)}9%{opacity:1;transform:scale(1)}88%{opacity:1;transform:scale(1)}96%,100%{opacity:0;transform:scale(.15)}}
+@keyframes fadeup{0%{opacity:0;transform:translateY(12px)}7%{opacity:1;transform:translateY(0)}88%{opacity:1;transform:translateY(0)}96%,100%{opacity:0;transform:translateY(12px)}}
+@keyframes drop{0%{opacity:0;transform:translateY(-52px)}7%{opacity:1;transform:translateY(0)}88%{opacity:1;transform:translateY(0)}96%,100%{opacity:0;transform:translateY(-52px)}}
+@keyframes flip{0%{opacity:0;transform:scaleY(.08)}7%{opacity:1;transform:scaleY(1)}88%{opacity:1;transform:scaleY(1)}96%,100%{opacity:0;transform:scaleY(.08)}}
+@keyframes lightup{0%{fill:#161b22;opacity:.4}8%{fill:var(--c);opacity:1}88%{fill:var(--c);opacity:1}96%,100%{fill:#161b22;opacity:.4}}
+.branch{animation:draw 13s ease-in-out infinite;animation-fill-mode:backwards}@keyframes draw{0%{stroke-dashoffset:229}14%{stroke-dashoffset:0}88%{stroke-dashoffset:0}96%,100%{stroke-dashoffset:229}}
+</style>
+<rect x="1" y="1" width="898" height="353" rx="16" fill="#0d1117" stroke="#30363d"/>
+<circle cx="40" cy="34" r="6.5" fill="#f85149"/>
+<circle cx="64" cy="34" r="6.5" fill="#d29922"/>
+<circle cx="88" cy="34" r="6.5" fill="#3fb950"/>
+<text class="muted fadeup" x="122" y="40" font-size="15" style="animation-delay:.1s">$ git log --oneline --graph</text>
+<line x1="28" y1="56" x2="872" y2="56" stroke="#30363d"/>
+<line class="branch" x1="64" y1="84" x2="64" y2="321" stroke="#26a641" stroke-width="3" stroke-linecap="round" stroke-dasharray="229" stroke-dashoffset="0"/>
+<circle class="pop" cx="64" cy="93" r="7" fill="#39d353" stroke="#0d1117" stroke-width="3" style="animation-delay:0.50s"/>
+<text class="fadeup" x="92" y="98" font-size="16" style="animation-delay:0.60s"><tspan class="accent">f3a9c1e</tspan>  Web Developer &amp; Team Lead (E-commerce) @ OnScope Media <tspan class="accent">(HEAD -&gt; main)</tspan></text>
+<circle class="pop" cx="64" cy="136" r="7" fill="#39d353" stroke="#0d1117" stroke-width="3" style="animation-delay:0.95s"/>
+<text class="fadeup" x="92" y="141" font-size="16" style="animation-delay:1.05s"><tspan class="accent">8b2d4a7</tspan>  OnScope Media since Feb 2024 — freelancing since ~2021</text>
+<circle class="pop" cx="64" cy="179" r="7" fill="#39d353" stroke="#0d1117" stroke-width="3" style="animation-delay:1.40s"/>
+<text class="fadeup" x="92" y="184" font-size="16" style="animation-delay:1.50s"><tspan class="accent">c51e902</tspan>  50+ websites shipped — WordPress, Shopify, React, Next.js</text>
+<circle class="pop" cx="64" cy="222" r="7" fill="#39d353" stroke="#0d1117" stroke-width="3" style="animation-delay:1.85s"/>
+<text class="fadeup" x="92" y="227" font-size="16" style="animation-delay:1.95s"><tspan class="accent">27f6b3d</tspan>  12th class, Pre-Computer Science — Ali Baba College, Jamshoro</text>
+<circle class="pop" cx="64" cy="265" r="7" fill="#39d353" stroke="#0d1117" stroke-width="3" style="animation-delay:2.30s"/>
+<text class="fadeup" x="92" y="270" font-size="16" style="animation-delay:2.40s"><tspan class="accent">9a04e18</tspan>  Kotri, Sindh, Pakistan — remote worldwide, ~20 hrs/week</text>
+<circle class="pop" cx="64" cy="308" r="7" fill="#39d353" stroke="#0d1117" stroke-width="3" style="animation-delay:2.75s"/>
+<text class="fadeup" x="92" y="313" font-size="16" style="animation-delay:2.85s"><tspan class="accent">d7c31f5</tspan>  abdullahaliu490@gmail.com · WhatsApp +92 325 8914798</text>
+</svg>
