@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="320" viewBox="0 0 900 320" role="img">
+<style>
+text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;fill:#1f2328}
+.sans{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif}
+.muted{fill:#59636e} .accent{fill:#8250df}
+.pop,.fadeup,.drop,.flip,.ns,.sq{animation-duration:13s;animation-timing-function:ease-in-out;animation-iteration-count:infinite;animation-fill-mode:backwards;transform-box:fill-box;transform-origin:center}
+.pop{animation-name:pop} .fadeup{animation-name:fadeup}
+.drop{animation-name:drop} .flip{animation-name:flip}
+.ns{animation-name:lightup} .sq{animation-name:pop}
+@keyframes pop{0%{opacity:0;transform:scale(.15)}6%{opacity:1;transform:scale(1.18)}9%{opacity:1;transform:scale(1)}88%{opacity:1;transform:scale(1)}96%,100%{opacity:0;transform:scale(.15)}}
+@keyframes fadeup{0%{opacity:0;transform:translateY(12px)}7%{opacity:1;transform:translateY(0)}88%{opacity:1;transform:translateY(0)}96%,100%{opacity:0;transform:translateY(12px)}}
+@keyframes drop{0%{opacity:0;transform:translateY(-52px)}7%{opacity:1;transform:translateY(0)}88%{opacity:1;transform:translateY(0)}96%,100%{opacity:0;transform:translateY(-52px)}}
+@keyframes flip{0%{opacity:0;transform:scaleY(.08)}7%{opacity:1;transform:scaleY(1)}88%{opacity:1;transform:scaleY(1)}96%,100%{opacity:0;transform:scaleY(.08)}}
+@keyframes lightup{0%{fill:#ebedf0;opacity:.4}8%{fill:var(--c);opacity:1}88%{fill:var(--c);opacity:1}96%,100%{fill:#ebedf0;opacity:.4}}
+
+</style>
+<rect x="1" y="1" width="898" height="318" rx="16" fill="#ffffff" stroke="#d0d7de"/>
+<rect class="pop" x="28" y="30" width="13" height="13" rx="3" fill="#40c463" style="animation-delay:0.10s"/><rect class="pop" x="45" y="30" width="13" height="13" rx="3" fill="#30a14e" style="animation-delay:0.22s"/><rect class="pop" x="62" y="30" width="13" height="13" rx="3" fill="#216e39" style="animation-delay:0.34s"/><text class="sans fadeup" x="86" y="44" font-size="21" font-weight="700" style="animation-delay:0.10s">By the numbers</text>
+<line x1="28" y1="270" x2="872" y2="270" stroke="#d0d7de" stroke-width="2"/>
+<rect class="drop" x="108" y="250" width="64" height="12.5" rx="3.5" fill="#9be9a8" style="animation-delay:0.30s"/>
+<rect class="drop" x="108" y="234" width="64" height="12.5" rx="3.5" fill="#9be9a8" style="animation-delay:0.38s"/>
+<rect class="drop" x="108" y="218" width="64" height="12.5" rx="3.5" fill="#40c463" style="animation-delay:0.46s"/>
+<rect class="drop" x="108" y="202" width="64" height="12.5" rx="3.5" fill="#40c463" style="animation-delay:0.54s"/>
+<rect class="drop" x="108" y="186" width="64" height="12.5" rx="3.5" fill="#40c463" style="animation-delay:0.62s"/>
+<rect class="drop" x="108" y="170" width="64" height="12.5" rx="3.5" fill="#30a14e" style="animation-delay:0.70s"/>
+<rect class="drop" x="108" y="154" width="64" height="12.5" rx="3.5" fill="#30a14e" style="animation-delay:0.78s"/>
+<rect class="drop" x="108" y="138" width="64" height="12.5" rx="3.5" fill="#30a14e" style="animation-delay:0.86s"/>
+<rect class="drop" x="108" y="122" width="64" height="12.5" rx="3.5" fill="#216e39" style="animation-delay:0.94s"/>
+<rect class="drop" x="108" y="106" width="64" height="12.5" rx="3.5" fill="#216e39" style="animation-delay:1.02s"/>
+<text class="sans fadeup" x="140" y="90" font-size="31" font-weight="800" text-anchor="middle" style="animation-delay:1.10s">25</text>
+<text class="fadeup muted" x="140" y="296" font-size="15" text-anchor="middle" style="animation-delay:1.25s">Repositories</text>
+<rect class="drop" x="315" y="250" width="64" height="12.5" rx="3.5" fill="#9be9a8" style="animation-delay:0.48s"/>
+<rect class="drop" x="315" y="234" width="64" height="12.5" rx="3.5" fill="#9be9a8" style="animation-delay:0.56s"/>
+<rect class="drop" x="315" y="218" width="64" height="12.5" rx="3.5" fill="#40c463" style="animation-delay:0.64s"/>
+<rect class="drop" x="315" y="202" width="64" height="12.5" rx="3.5" fill="#40c463" style="animation-delay:0.72s"/>
+<rect class="drop" x="315" y="186" width="64" height="12.5" rx="3.5" fill="#40c463" style="animation-delay:0.80s"/>
+<rect class="drop" x="315" y="170" width="64" height="12.5" rx="3.5" fill="#40c463" style="animation-delay:0.88s"/>
+<rect class="drop" x="315" y="154" width="64" height="12.5" rx="3.5" fill="#30a14e" style="animation-delay:0.96s"/>
+<rect class="drop" x="315" y="138" width="64" height="12.5" rx="3.5" fill="#30a14e" style="animation-delay:1.04s"/>
+<rect class="drop" x="315" y="122" width="64" height="12.5" rx="3.5" fill="#30a14e" style="animation-delay:1.12s"/>
+<rect class="drop" x="315" y="106" width="64" height="12.5" rx="3.5" fill="#30a14e" style="animation-delay:1.20s"/>
+<rect class="drop" x="315" y="90" width="64" height="12.5" rx="3.5" fill="#216e39" style="animation-delay:1.28s"/>
+<rect class="drop" x="315" y="74" width="64" height="12.5" rx="3.5" fill="#8250df" style="animation-delay:1.36s"/>
+<text class="sans fadeup" x="347" y="58" font-size="31" font-weight="800" text-anchor="middle" style="animation-delay:1.44s">50+</text>
+<text class="fadeup muted" x="347" y="296" font-size="15" text-anchor="middle" style="animation-delay:1.59s">Websites shipped</text>
+<rect class="drop" x="522" y="250" width="64" height="12.5" rx="3.5" fill="#9be9a8" style="animation-delay:0.66s"/>
+<rect class="drop" x="522" y="234" width="64" height="12.5" rx="3.5" fill="#40c463" style="animation-delay:0.74s"/>
+<rect class="drop" x="522" y="218" width="64" height="12.5" rx="3.5" fill="#30a14e" style="animation-delay:0.82s"/>
+<rect class="drop" x="522" y="202" width="64" height="12.5" rx="3.5" fill="#216e39" style="animation-delay:0.90s"/>
+<text class="sans fadeup" x="554" y="186" font-size="31" font-weight="800" text-anchor="middle" style="animation-delay:0.98s">4+</text>
+<text class="fadeup muted" x="554" y="296" font-size="15" text-anchor="middle" style="animation-delay:1.13s">Years building</text>
+<rect class="drop" x="729" y="250" width="64" height="12.5" rx="3.5" fill="#9be9a8" style="animation-delay:0.84s"/>
+<rect class="drop" x="729" y="234" width="64" height="12.5" rx="3.5" fill="#9be9a8" style="animation-delay:0.92s"/>
+<rect class="drop" x="729" y="218" width="64" height="12.5" rx="3.5" fill="#40c463" style="animation-delay:1.00s"/>
+<rect class="drop" x="729" y="202" width="64" height="12.5" rx="3.5" fill="#30a14e" style="animation-delay:1.08s"/>
+<rect class="drop" x="729" y="186" width="64" height="12.5" rx="3.5" fill="#30a14e" style="animation-delay:1.16s"/>
+<rect class="drop" x="729" y="170" width="64" height="12.5" rx="3.5" fill="#30a14e" style="animation-delay:1.24s"/>
+<rect class="drop" x="729" y="154" width="64" height="12.5" rx="3.5" fill="#216e39" style="animation-delay:1.32s"/>
+<text class="sans fadeup" x="761" y="138" font-size="31" font-weight="800" text-anchor="middle" style="animation-delay:1.40s">13</text>
+<text class="fadeup muted" x="761" y="296" font-size="15" text-anchor="middle" style="animation-delay:1.55s">Public repos</text>
+</svg>
